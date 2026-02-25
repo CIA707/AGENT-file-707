@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOP SECRET 707 • ULTRA CLASSIFIED</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    height:100%;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color:#e4e4e4;
+    background:#000;
+    overflow-x:hidden;
+}
+
+/* BACKGROUND IMAGE */
+.bg{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:url("https://upload.wikimedia.org/wikipedia/commons/5/57/Aerial_view_of_the_Central_Intelligence_Agency_headquarters%2C_Langley%2C_Virginia_-_Corrected_and_Cropped.jpg") center/cover no-repeat;
+    z-index:-3;
+}
+
+/* DARK OVERLAY */
+.overlay{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.88);
+    z-index:-2;
+}
+
+/* SUBTLE GRID */
+.grid{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    z-index:-1;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    width:100%;
+    padding:20px 60px;
+    background:rgba(0,0,0,0.95);
+    border-bottom:1px solid #8b0000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:100;
+}
+
+header h1{
+    font-size:22px;
+    letter-spacing:3px;
+    color:#c40000;
+}
+
+header span{
+    font-size:12px;
+    color:#888;
+    letter-spacing:1px;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+    padding-top:80px;
+}
+
+.hero h2{
+    font-size:42px;
+    font-weight:600;
+    color:#c40000;
+    letter-spacing:2px;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:17px;
+    color:#bcbcbc;
+    max-width:650px;
+    line-height:1.6;
+}
+
+/* PROFESSIONAL BUTTON */
+.hero button{
+    margin-top:35px;
+    padding:14px 40px;
+    font-size:14px;
+    background:#8b0000;
+    border:1px solid #c40000;
+    color:white;
+    letter-spacing:2px;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.hero button:hover{
+    background:#c40000;
+    box-shadow:0 0 15px rgba(196,0,0,0.5);
+}
+
+/* SECTION */
+.section{
+    max-width:1000px;
+    margin:100px auto;
+    padding:50px;
+    background:rgba(10,10,10,0.8);
+    border-left:2px solid #8b0000;
+}
+
+.section h2{
+    color:#c40000;
+    margin-bottom:15px;
+    font-size:20px;
+    letter-spacing:1px;
+}
+
+.section p{
+    color:#cfcfcf;
+    line-height:1.7;
+    font-size:15px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    background:#0a0a0a;
+    border-top:1px solid #8b0000;
+    font-size:12px;
+    color:#666;
+    letter-spacing:1px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="overlay"></div>
+<div class="grid"></div>
+
+<header>
+    <h1>TOP SECRET 707</h1>
+    <span>CLASSIFIED INTELLIGENCE PORTAL</span>
+</header>
+
+<section class="hero">
+    <h2>CLASSIFIED ACCESS TERMINAL</h2>
+    <p>
+        Secure digital infrastructure for encrypted intelligence archives,
+        global operational oversight, and strategic foreign intelligence analysis.
+    </p>
+<button onclick="window.location='dashboard.html'">
+    VIEW SECRET FILES
+</button>
+</section>
+
+<div class="section">
+    <h2>ABOUT TRF</h2>
+    <p>
+        Tactical Record File (TRF) is an encrypted intelligence registry
+        responsible for documenting foreign operations, threat analysis,
+        and classified reporting.
+    </p>
+</div>
+
+<div class="section">
+    <h2>MISSION DIRECTIVE</h2>
+    <p>
+        Strategic collection, evaluation, and dissemination of foreign
+        intelligence to safeguard national interests and maintain global stability.
+    </p>
+</div>
+
+<div class="section">
+    <h2>OPERATIONS ARCHIVE</h2>
+    <p>
+        Secure documentation of covert programs, operational developments,
+        and evolving threat assessments.
+    </p>
+</div>
+
+<footer>
+ULTRA SECURE CLASSIFIED SYSTEM • 2026 • AUTHORIZED PERSONNEL ONLY
+</footer>
+
+</body>
+</html>

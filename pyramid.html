@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOP SECRET 707 • Pyramid Files</title>
+<style>
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+     font-family: 'Courier New', monospace;
+}
+
+body {
+    background:#000;
+    color:#e4e4e4;
+}
+
+/* HEADER */
+header{
+    background: rgba(10,10,10,0.95);
+    padding:18px 30px;
+    border-bottom:2px solid #8b0000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    color:#c40000;
+    letter-spacing:2px;
+}
+
+header nav a{
+    color:#ccc;
+    text-decoration:none;
+    margin-left:28px;
+    transition:0.3s;
+}
+
+header nav a:hover{
+    color:#c40000;
+}
+
+/* MAIN CONTENT */
+main{
+    max-width:1000px;
+    margin:60px auto;
+    padding:20px;
+}
+
+.card{
+    background:#111;
+    border-left:3px solid #8b0000;
+    padding:25px;
+    margin-bottom:30px;
+}
+
+.card h2{
+    color:#c40000;
+    margin-bottom:15px;
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    margin-bottom:15px;
+    border:1px solid #333;
+}
+
+.card p{
+    color:#bbb;
+    line-height:1.6;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:12px;
+    padding:8px 16px;
+    background:#8b0000;
+    color:white;
+    border:none;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#c40000;
+}
+
+/* MODAL WARNING */
+#faceModal {
+    display:none;
+    position:fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.95);
+    color: crimson;
+    font-size:24px;
+    font-weight:bold;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    z-index:1000;
+    display:flex;
+    flex-direction:column;
+}
+
+#faceModal img {
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    margin-bottom:20px;
+    border: 3px solid #c40000;
+}
+
+#faceModal button{
+    margin:12px 6px 0;
+    padding:10px 20px;
+    background:#8b0000;
+    color:white;
+    border:none;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#faceModal button:hover{
+    background:#c40000;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    color:#777;
+    border-top:2px solid #8b0000;
+    margin-top:40px;
+    font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>PYRAMID FILES</h1>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="#" onclick="logout()">Log Out</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- CARDS -->
+<div class="card">
+    <h2> High Profile Names</h2>
+    
+    <p>Confidential listings of high-ranking political figures, influential business leaders, and persons of interest monitored for intelligence purposes.</p>
+    <button class="btn" onclick="showFaceScan()">View Files</button>
+</div>
+
+<div class="card">
+    <h2> Mafia & Criminal Organizations</h2>
+   
+    <p>Global organized crime syndicates, mafia families, and underground networks tracked for threat assessment and law enforcement cooperation.</p>
+    <button class="btn" onclick="showFaceScan()">View Files</button>
+</div>
+
+<div class="card">
+    <h2> Secret Societies</h2>
+    
+    <p>Occult societies, clandestine groups, and elite networks with covert influence across international operations and economic sectors.</p>
+    <button class="btn" onclick="showFaceScan()">View Files</button>
+</div>
+
+<div class="card">
+    <h2> Global Pyramid Intelligence</h2>
+   
+    <p>Compilation of global intelligence on hierarchical power structures, covert alliances, and high-level covert operations forming the 'pyramid' of influence.</p>
+    <button class="btn" onclick="showFaceScan()">View Files</button>
+</div>
+
+<!-- FACE SCAN MODAL -->
+<div id="faceModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.95); color:crimson; font-size:24px; font-weight:bold; justify-content:center; align-items:center; text-align:center; padding:40px; z-index:1000; flex-direction:column;">
+    <div style="border:3px solid #c40000; width:180px; height:180px; border-radius:50%; margin-bottom:20px; display:flex; justify-content:center; align-items:center; font-size:48px;">
+        
+    </div>
+    <div> Face Not Recognized</div>
+    <div style="margin-top:15px; font-size:16px; color:#aaa;">Scanning..</div>
+</div>
+
+<script>
+function showFaceScan() {
+    const modal = document.getElementById('faceModal');
+    modal.style.display = 'flex';
+    // Automatically hide after 3 seconds
+    setTimeout(() => {
+        modal.style.display = 'none';
+    }, 3000);
+}
+</script>
+
+
+<footer>
+TOP SECRET 707 • PYRAMID FILES • AUTHORIZED PERSONNEL ONLY • 2026
+</footer>
+
+
+
+</body>
+</html>
